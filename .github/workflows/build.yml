@@ -1,0 +1,31 @@
+name: Build Dystrykty
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Pobierz kod
+        uses: actions/checkout@v4
+
+      - name: Ustaw Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Zbuduj plugin
+        run: mvn clean package
+
+      - name: Zapisz plik JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: Dystrykty
+          path: target/Dystrykty-1.1.0.jar
