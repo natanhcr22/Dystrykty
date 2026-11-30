@@ -1,0 +1,25 @@
+name: Dystrykty
+version: 1.1.0
+main: pl.districts.DistrictsPlugin
+api-version: '1.21'
+description: Dystrykty z Igrzysk Śmierci
+commands:
+  dystrykt:
+    description: Komendy dystryktów
+    aliases: [district, dystrykty]
+    usage: /dystrykt pomoc
+  adystrykt:
+    description: Administracja dystryktami
+    aliases: [adistrict]
+    usage: /adystrykt usun <1-12>
+    permission: districts.admin
+permissions:
+  districts.use:
+    description: Podstawowe komendy dystryktów
+    default: true
+  districts.tp:
+    description: Teleport do spawnu dystryktu
+    default: true
+  districts.admin:
+    description: Administracja dystryktami
+    default: op
