@@ -1,0 +1,81 @@
+ustawienia:
+  format-prefiksu: "D{id} "
+  kolor-nicku: white
+  wymagaj-zaproszenia: true
+  czas-zaproszenia-sekundy: 60
+  ochrona-przed-biciem: false
+  zestaw-tylko-raz: true
+
+dystrykty:
+  1:
+    nazwa: "Luksus"
+    kolor: light_purple
+    opis: "Luksusowe dobra dla Kapitolu."
+    efekty: ["luck:0"]
+    zestaw: ["GOLDEN_APPLE:2", "AMETHYST_SHARD:8", "GOLD_INGOT:8"]
+  2:
+    nazwa: "Kamieniołomy"
+    kolor: dark_gray
+    opis: "Kamieniarze i zaplecze Strażników Pokoju."
+    efekty: ["resistance:0"]
+    zestaw: ["STONE_SWORD:1", "STONE_BRICKS:32", "STONE_PICKAXE:1"]
+  3:
+    nazwa: "Technologia"
+    kolor: aqua
+    opis: "Elektronika i maszyny."
+    efekty: ["night_vision:0"]
+    zestaw: ["REDSTONE:32", "REPEATER:4", "OBSERVER:2", "PISTON:4"]
+  4:
+    nazwa: "Rybołówstwo"
+    kolor: blue
+    opis: "Rybacy znad morza."
+    efekty: ["dolphins_grace:0", "water_breathing:0"]
+    zestaw: ["FISHING_ROD:1", "COOKED_COD:16", "TRIDENT:1"]
+  5:
+    nazwa: "Energetyka"
+    kolor: yellow
+    opis: "Elektrownie dla całego Panem."
+    efekty: ["fire_resistance:0"]
+    zestaw: ["LIGHTNING_ROD:2", "COPPER_INGOT:16", "LANTERN:4"]
+  6:
+    nazwa: "Transport"
+    kolor: white
+    opis: "Pociągi i logistyka."
+    efekty: ["speed:0"]
+    zestaw: ["MINECART:2", "RAIL:32", "POWERED_RAIL:8", "SADDLE:1"]
+  7:
+    nazwa: "Drwale"
+    kolor: dark_green
+    opis: "Drwale i tartaki."
+    efekty: ["strength:0"]
+    zestaw: ["IRON_AXE:1", "OAK_LOG:32", "APPLE:8"]
+  8:
+    nazwa: "Włókiennictwo"
+    kolor: red
+    opis: "Tkaniny i odzież."
+    efekty: ["jump_boost:0"]
+    zestaw: ["SHEARS:1", "WHITE_WOOL:16", "LEATHER:8"]
+  9:
+    nazwa: "Zboże"
+    kolor: gold
+    opis: "Pola zbóż i piekarnie."
+    efekty: ["health_boost:0"]
+    zestaw: ["BREAD:16", "WHEAT:16", "HAY_BLOCK:4"]
+  10:
+    nazwa: "Hodowla"
+    kolor: dark_red
+    opis: "Bydło, owce i konie."
+    efekty: ["speed:0"]
+    zestaw: ["COOKED_BEEF:16", "LEAD:4", "LEATHER:8", "BOW:1", "ARROW:16"]
+  11:
+    nazwa: "Rolnictwo"
+    kolor: green
+    opis: "Sady i uprawy."
+    efekty: ["saturation:0"]
+    zestaw: ["IRON_HOE:1", "CARROT:16", "POTATO:16", "WHEAT_SEEDS:16"]
+  12:
+    nazwa: "Górnictwo węgla"
+    kolor: dark_aqua
+    opis: "Kopalnie węgla – dom Katniss."
+    efekty: ["haste:0"]
+    zestaw: ["IRON_PICKAXE:1", "COAL:32", "TORCH:32", "BREAD:8"]
